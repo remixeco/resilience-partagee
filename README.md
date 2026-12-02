@@ -2,5 +2,6 @@
 
 - `index.html` présente le modèle économique.
 - `jeu-politique.html` contient le jeu politique.
-- `jeux/` contient le jeu pédagogique, le laboratoire et leurs sources. Voir [la documentation](jeux/README.md).
-- Vérification du modèle : `node jeux/sources/tests/model.test.js`.
+- `resilience-partagee-sources.zip` contient l’archive des sources. Le fichier `resilience-partagee.bundle` conserve l’historique Git.
+
+La [fiche Résilience partagée](https://www.remihanditech.com/experience/#/projet-resilience-partagee) présente le projet et ses simulations pédagogiques.
